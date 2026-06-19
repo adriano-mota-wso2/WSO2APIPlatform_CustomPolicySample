@@ -1,0 +1,9 @@
+[package]
+org = "amlabenv"
+name = "validateHeaderAM"
+version = "1.0.0"
+distribution = "2201.3.1"
+keywords = ["choreo-apim-mediation-policy","choreo-apim-mediation-request-flow","choreo-apim-mediation-response-flow"]
+
+[build-options]
+observabilityIncluded = true
